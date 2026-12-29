@@ -1,3 +1,7 @@
+
+
+this is the talentbridge latform that is the bridge between the tech staff and the tech company
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
